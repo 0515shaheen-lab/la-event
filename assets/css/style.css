@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.imgBg{
+    background-image: url('../images/bg.webp');
+}
