@@ -15,43 +15,93 @@
 <body class="font-['Montserrat'] bg-[#fff9f3]">
 
     <header class="sticky top-0 bg-[#f4f4f4] shadow-xl z-50">
-        <div
-            class="text-center md:flex justify-between items-center p-3 md:px-5 md:py-4 lg:max-w-7xl md:max-w-3xl max-w-93.75 mx-auto">
-            <div class="flex justify-center">
+    <div
+        class="flex justify-between items-center p-3 md:px-5 md:py-4 lg:max-w-7xl md:max-w-3xl max-w-93.75 mx-auto">
+
+        <div>
+            <a href="index.html">
                 <img src="assets/images/logo.png" alt="Logo" class="w-37.5">
-            </div>
-            <div class="hidden md:block">
-                <ul class="flex gap-7 font-semibold items-center text-gray-700">
+            </a>
+        </div>
+
+        <nav class="hidden md:block">
+            <ul class="flex gap-7 font-semibold items-center text-gray-700">
+                <li>
+                    <a href="index.html" class="text-orange-500 border-b-2 border-orange-500 pb-1">
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a href="lineup.html" class="hover:text-orange-500 duration-200">
+                        Lineup
+                    </a>
+                </li>
+                <li>
+                    <a href="highlights.html" class="hover:text-orange-500 duration-200">
+                        Highlights
+                    </a>
+                </li>
+                <li>
+                    <a href="sponsors.html" class="hover:text-orange-500 duration-200">
+                        Sponsors & Partners
+                    </a>
+                </li>
+                <li>
+                    <a href="register.html"
+                        class="bg-orange-500 text-5xl w-8 h-8 rounded-full hover:bg-orange-600 hover:shadow-xl duration-200 flex items-center justify-center">
+                        <i class="fa-solid fa-user-plus text-base"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <details class="relative md:hidden">
+            <summary
+                class="cursor-pointer bg-orange-500 text-white w-10 h-10 rounded-lg flex items-center justify-center hover:bg-orange-600">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </summary>
+
+            <nav class="absolute right-0 top-full mt-3 w-64 bg-[#f4f4f4] shadow-xl rounded-xl p-5">
+                <ul class="flex flex-col gap-5 font-semibold text-gray-700">
+
                     <li>
-                        <a href="index.html" class="hover:text-orange-500 duration-200">
+                        <a href="index.html" class="text-orange-500">
                             Home
                         </a>
                     </li>
+
                     <li>
                         <a href="lineup.html" class="hover:text-orange-500 duration-200">
                             Lineup
                         </a>
                     </li>
+
                     <li>
                         <a href="highlights.html" class="hover:text-orange-500 duration-200">
                             Highlights
                         </a>
                     </li>
+
                     <li>
-                        <a href="sponsors.html" class="text-orange-500 border-b-2 border-orange-500 pb-1">
+                        <a href="sponsors.html" class="hover:text-orange-500 duration-200">
                             Sponsors & Partners
                         </a>
                     </li>
+
                     <li>
                         <a href="register.html"
-                            class="bg-orange-500 text-5xl w-8 h-8 rounded-full hover:bg-orange-600 hover:shadow-xl duration-200 flex items-center justify-center">
-                            <i class="fa-solid fa-user-plus text-base"></i>
+                            class="flex items-center gap-2 bg-orange-500 text-white px-4 py-3 rounded-lg hover:bg-orange-600 duration-200">
+                            <i class="fa-solid fa-user-plus"></i>
+                            Register
                         </a>
                     </li>
+
                 </ul>
-            </div>
-        </div>
-    </header>
+            </nav>
+        </details>
+
+    </div>
+</header>
 
     <main>
 
